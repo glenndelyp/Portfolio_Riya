@@ -20,15 +20,15 @@ export const config = {
 
   socials: {
     linkedin: "https://www.linkedin.com/in/rhea-mae-dacay-6269b8316/",
-    github: "https://github.com/rheamae",
-    instagram: "https://www.instagram.com/rheamaedacay/",
+    github: "https://github.com/riyadcy22",
+    instagram: "https://www.instagram.com/riyxlxs/",
   },
 
   about: {
     role: "UI/UX Designer & Frontend Developer",
     bio: "A motivated individual with strong communication and organizational skills, demonstrating the ability to manage responsibilities alongside work commitments effectively. Proven to be reliable, adaptable, and highly disciplined, with a strong work ethic and keen attention to detail. Willing to learn and grow in a professional environment by applying theoretical knowledge, developing practical competencies, and contributing meaningfully to the goals of the organization.",
     bio2: "When I'm not designing, you'll find me exploring new design trends, sipping coffee, and constantly learning something new.",
-    resumeUrl: "/resume.pdf",
+    resumeUrl: "/resume_rhea.pdf",
     location: "Philippines",
     availability: "Freelance & Full-time",
     stats: [
